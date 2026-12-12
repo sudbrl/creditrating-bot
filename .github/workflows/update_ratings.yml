@@ -3,7 +3,7 @@ name: Update Ratings Data
 
 on:
   schedule:
-    - cron: '45 0 * * *'
+    - cron: '0 13 * * *'
   workflow_dispatch:
 
 jobs:
