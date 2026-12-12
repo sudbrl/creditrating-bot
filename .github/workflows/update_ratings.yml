@@ -3,15 +3,13 @@ name: Update Ratings Data
 
 on:
   schedule:
-    - cron: '45 17 * * *'
-      timezone: 'Asia/Kathmandu'
+    - cron: '3 * * * *'
   workflow_dispatch:
 
 jobs:
   update-data:
     name: Fetch and Update Ratings
     runs-on: ubuntu-latest
-    timeout-minutes: 10
 
     permissions:
       contents: write
@@ -19,8 +17,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v4
@@ -28,24 +24,20 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: |
-          pip install requests
+        run: pip install requests
 
       - name: Fetch and save data
-        run: |
-          python fetch_and_update.py
+        run: python fetch_and_update.py
 
       - name: Commit and push changes
         run: |
           git config user.name "GitHub Actions Bot"
           git config user.email "actions@github.com"
-
           git add data/ratings.json
 
           if ! git diff --staged --quiet; then
-            git commit -m "Update ratings data $(date '+%Y-%m-%d %H:%M')"
+            git commit -m "Update ratings data"
             git push
-            echo "Ratings data successfully updated."
           else
-            echo "No changes in ratings data."
+            echo "No changes to commit"
           fi
