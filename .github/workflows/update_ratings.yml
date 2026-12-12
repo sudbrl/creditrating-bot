@@ -1,48 +1,51 @@
+
 name: Update Ratings Data
 
 on:
   schedule:
-    - cron: '45 11 * * *'  # Daily at 5:30 PM NPT (11:45 AM UTC)
-  workflow_dispatch:      # Manual trigger
+    - cron: '38 17 * * *'
+      timezone: 'Asia/Kathmandu'
+  workflow_dispatch:
 
 jobs:
   update-data:
     name: Fetch and Update Ratings
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 10
+
     permissions:
-      contents: write    # Allow pushing changes
-    
+      contents: write
+
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
-      with:
-        token: ${{ secrets.GITHUB_TOKEN }}
-    
-    - name: Set up Python
-      uses: actions/setup-python@v4
-      with:
-        python-version: '3.11'
-    
-    - name: Install dependencies
-      run: |
-        pip install requests
-    
-    - name: Fetch and save data
-      run: |
-        python fetch_and_update.py
-    
-    - name: Commit and push changes
-      run: |
-        git config user.name "GitHub Actions Bot"
-        git config user.email "actions@github.com"
-        git add data/ratings.json
-        if ! git diff --staged --quiet; then
-          git commit -m "Update ratings data $(date '+%Y-%m-%d %H:%M')"
-          git push
-          echo "✅ Changes committed and pushed"
-        else
-          echo "✅ No changes to commit"
-        fi
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests
+
+      - name: Fetch and save data
+        run: |
+          python fetch_and_update.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "GitHub Actions Bot"
+          git config user.email "actions@github.com"
+
+          git add data/ratings.json
+
+          if ! git diff --staged --quiet; then
+            git commit -m "Update ratings data $(date '+%Y-%m-%d %H:%M')"
+            git push
+            echo "Ratings data successfully updated."
+          else
+            echo "No changes in ratings data."
+          fi
