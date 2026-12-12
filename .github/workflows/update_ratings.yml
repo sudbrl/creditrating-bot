@@ -3,7 +3,7 @@ name: Update Ratings Data
 
 on:
   schedule:
-    - cron: '38 17 * * *'
+    - cron: '45 17 * * *'
       timezone: 'Asia/Kathmandu'
   workflow_dispatch:
 
