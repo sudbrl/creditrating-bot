@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-14T17:31:19.966725",
-    "totalRecords": 4466,
+    "lastUpdated": "2026-12-15T14:44:27.276507",
+    "totalRecords": 4486,
     "sources": [
       "care",
       "icra",
@@ -9,6 +9,215 @@
     ]
   },
   "records": [
+    {
+      "id": "6a9f74c4355397ac",
+      "src": "care",
+      "title": "Evergreen Agro Polymers Industries Private Limited - Bank Facilities Ratings Assigned",
+      "co": "Evergreen Agro Polymers Industries Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Evergreen_Agro_Polymers_Industries_Private_Limited_-_Bank_Facilities_Ratings_Assigned.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9814
+    },
+    {
+      "id": "13d4bc33c4a27c7c",
+      "src": "care",
+      "title": "Phedikhola Hydropower Company Limited - Bank Facilities Rating Reaffirmed",
+      "co": "Phedikhola Hydropower Company Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Phedikhola_Hydropower_Company_Limited_-_Bank_Facilities_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9815
+    },
+    {
+      "id": "395404ca236db4c5",
+      "src": "care",
+      "title": "Royal Construction - Bank Facilities Ratings Reaffirmed",
+      "co": "Royal Construction",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Royal_Construction_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9816
+    },
+    {
+      "id": "9aec30a6399d6874",
+      "src": "icra",
+      "title": "Nepal SBI Bank Limited: Ratings upgraded to [ICRANP-IR] AA+ and [ICRANP] LAA+",
+      "co": "Nepal SBI Bank Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.581-Nepal-SBI-Bank_Surveillance-of-ratings_December-2026_Final.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9792
+    },
+    {
+      "id": "7682f2bb08c05660",
+      "src": "icra",
+      "title": "Vijaya Laghubitta Bittiya Sanstha Limited: Rating reaffirmed with continuation of ‘Watch with Negative Implications’",
+      "co": "Vijaya Laghubitta Bittiya Sanstha Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.580-Vijaya-Laghubitta-Bittiya-Sanstha-Limited_IR-Surveillance_December-2026.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9793
+    },
+    {
+      "id": "7a1038926b10dda3",
+      "src": "icra",
+      "title": "Sumy Pharmaceuticals Private Limited: Ratings revised and moved to ‘Issuer Not Cooperating’ category with notice for withdrawal",
+      "co": "Sumy Pharmaceuticals Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.579-Sumy-Pharmaceuticals-Private-Limited_Ratings-palced-on-Issuer-Not-Cooperating-category_December-2026.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9794
+    },
+    {
+      "id": "099a051135f00049",
+      "src": "icra",
+      "title": "Pumdikot Mahadev Cablecar Private Limited: Long term loan rating reaffirmed and short-term loan rating withdrawn",
+      "co": "Pumdikot Mahadev Cablecar Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.578-Pumdikot-Mahadev-Cablecar-Private-Limited_BLR-Surveillance_Dec_2026_Final.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9795
+    },
+    {
+      "id": "d378afefb19be6c3",
+      "src": "icra",
+      "title": "Dinesh Khadya Udhyog Private Limited: Ratings downgraded/revised and moved to ‘Issuer Not Cooperating’ category with notice for rating withdrawal",
+      "co": "Dinesh Khadya Udhyog Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.577-Dinesh-Khadya-Udhyog-Private-Limited_INC_December-2026.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9796
+    },
+    {
+      "id": "1fc221748b91763e",
+      "src": "icra",
+      "title": "Siddhartha Bank Limited: Issuer rating upgraded to [ICRANP-IR] A-; rating for matured debenture upgraded and withdrawn",
+      "co": "Siddhartha Bank Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.576-Siddhartha-Bank-Limited_Ratings-Surveillance_December-2026.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9797
+    },
+    {
+      "id": "180d0734e38709dc",
+      "src": "info",
+      "title": "Team Ventures Limited: Issuer Rating Revised",
+      "co": "Team Ventures Limited",
+      "url": "https://infomericsnepal.com/wp-content/uploads/2026/12/PR-Team-Ventures-Limited-1.pdf",
+      "page": "https://infomericsnepal.com/pressreleases/team-ventures-limited-issuer-rating-revised/",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9812
+    },
+    {
+      "id": "9b1bad60b3d86c2a",
+      "src": "info",
+      "title": "ANK Construction Company Private Limited: Bank Facilities Rating Reaffirmed",
+      "co": "ANK Construction Company Private Limited",
+      "url": "https://infomericsnepal.com/wp-content/uploads/2026/12/PR-ANK-Construction-Company-Private-Limited.pdf",
+      "page": "https://infomericsnepal.com/pressreleases/ank-construction-company-private-limited-bank-facilities-rating-reaffirmed-2/",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9813
+    },
+    {
+      "id": "ea6e52ad1031030f",
+      "src": "care",
+      "title": "Kalika Refinery Private Limited - Bank Facilities Rating Reaffirmed",
+      "co": "Kalika Refinery Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Kalika_Refinery_Private_Limited_-_Bank_Facilities_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-14",
+      "prec": "day",
+      "seq": 9817
+    },
+    {
+      "id": "5ea2512cb844c97d",
+      "src": "icra",
+      "title": "Balaji Enterprises Private Limited: Ratings reaffirmed",
+      "co": "Balaji Enterprises Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.575-Balaji-Enterprises-Private-Limited_BLR-Surveillance_December-2026_Final.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9798
+    },
+    {
+      "id": "3b9313e21c2cb23e",
+      "src": "care",
+      "title": "Budhigandaki Hydropower Private Limited - Bank Facilities Rating Reaffirmed",
+      "co": "Budhigandaki Hydropower Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Budhigandaki_Hydropower_Private_Limited_-__Bank_Facilities_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9818
+    },
+    {
+      "id": "3930ae0bfd95c02a",
+      "src": "care",
+      "title": "Madhyapur Hospital Limited - Issuer Rating Reaffirmed",
+      "co": "Madhyapur Hospital Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Madhyapur_Hospital_Limited_-_Issuer_Rating_Reaffirmed_.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9819
+    },
+    {
+      "id": "43869b225ba2f30f",
+      "src": "care",
+      "title": "Nepovit Ceramic Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Nepovit Ceramic Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Nepovit_Ceramic_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9820
+    },
+    {
+      "id": "94a513ae5249bb20",
+      "src": "care",
+      "title": "Peoples Hydropower Company Limited - Issuer Rating and Bank Facilities Ratings Revised",
+      "co": "Peoples Hydropower Company Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Peoples_Hydropower_Company_Limited_-_Issuer_Rating_and_Bank_Facilities_Ratings_Revised.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9821
+    },
+    {
+      "id": "fb9380c43d869e6e",
+      "src": "care",
+      "title": "Sanima Jum Hydropower Limited - Bank Facilities Rating Reaffirmed",
+      "co": "Sanima Jum Hydropower Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Sanima_Jum_Hydropower_Limited_-_Bank_Facilities_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9822
+    },
+    {
+      "id": "d18c88ae2fbbb45e",
+      "src": "care",
+      "title": "Sumeru Securities Private Limited - Short Term Bank Facilities Rating Assigned",
+      "co": "Sumeru Securities Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Sumeru_Securities_Private_Limited_-_Short_Term_Bank_Facilities_Rating_Assigned.pdf",
+      "page": "",
+      "date": "2026-12-11",
+      "prec": "day",
+      "seq": 9823
+    },
     {
       "id": "627aacc8861bd20e",
       "src": "care",
@@ -30,6 +239,17 @@
       "date": "2026-12-10",
       "prec": "day",
       "seq": 9766
+    },
+    {
+      "id": "69356a67ed285af2",
+      "src": "icra",
+      "title": "Omni Motors Private Limited: Long-term rating upgraded; short-term rating reaffirmed",
+      "co": "Omni Motors Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.574-Omni-Motors-Private-Limited_-BLR-Surveillance_December-2026-Updated.pdf",
+      "page": "",
+      "date": "2026-12-10",
+      "prec": "day",
+      "seq": 9799
     },
     {
       "id": "329eb48090142817",
@@ -49138,21 +49358,21 @@
   ],
   "stats": {
     "bySource": {
-      "care": 847,
-      "icra": 2787,
-      "info": 832
+      "care": 857,
+      "icra": 2795,
+      "info": 834
     },
     "byDate": {
-      "2026-12-10": 2,
+      "2026-12-15": 3,
+      "2026-12-14": 9,
+      "2026-12-11": 7,
+      "2026-12-10": 3,
       "2026-12-09": 3,
       "2026-12-08": 3,
       "2026-12-07": 9,
       "2026-12-04": 10,
       "2026-12-03": 5,
-      "2026-12-02": 1,
-      "2026-12-01": 4,
-      "2026-11-30": 9,
-      "2026-11-27": 6
+      "2026-12-02": 1
     },
     "byCompany": {
       "Grading of [ICRANP] ": 198,
