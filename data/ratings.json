@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-16T13:30:15.457225",
-    "totalRecords": 4486,
+    "lastUpdated": "2026-12-17T08:30:10.276477",
+    "totalRecords": 4497,
     "sources": [
       "care",
       "icra",
@@ -9,6 +9,17 @@
     ]
   },
   "records": [
+    {
+      "id": "e50a0aa98962112f",
+      "src": "info",
+      "title": "OM Hospital & Research Center Private Limited: Bank Facilities Rating Reaffirmed",
+      "co": "OM Hospital & Research Center Private Limited",
+      "url": "https://infomericsnepal.com/wp-content/uploads/2026/12/PR-OM-Hospital-Research-Center-Private-Limited.pdf",
+      "page": "https://infomericsnepal.com/pressreleases/om-hospital-research-center-private-limited-bank-facilities-rating-reaffirmed/",
+      "date": "2026-12-16",
+      "prec": "day",
+      "seq": 9870
+    },
     {
       "id": "6a9f74c4355397ac",
       "src": "care",
@@ -41,6 +52,116 @@
       "date": "2026-12-15",
       "prec": "day",
       "seq": 9816
+    },
+    {
+      "id": "9c0d95b92f42f760",
+      "src": "icra",
+      "title": "Nilgiri Khola Hydro Power Company Ltd.: Ratings upgraded to [ICRANP] LBB+/A4+",
+      "co": "Nilgiri Khola Hydro Power Company Ltd.",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.591-Nilgiri-Khola-Hydro-Power_BLR-Surveillance_December-2026_Final-upload.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9848
+    },
+    {
+      "id": "d7db2b5567fb3f63",
+      "src": "icra",
+      "title": "Arihant Polypacks Limited: Ratings withdrawn",
+      "co": "Arihant Polypacks Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.590-Arihant-Polypacks-Limited_Withdrawal_December-2026_V1.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9849
+    },
+    {
+      "id": "9668d01e089635b8",
+      "src": "icra",
+      "title": "Shree Raghupati Jute Mills Limited: Ratings withdrawn",
+      "co": "Shree Raghupati Jute Mills Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.589-Shree-Raghupati-Jute-Mills-Limited_Withdrawal_December-2026_V1.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9850
+    },
+    {
+      "id": "1f6b9a0f0f323fc3",
+      "src": "icra",
+      "title": "Arihant Multi-Fibres Limited: Ratings withdrawn",
+      "co": "Arihant Multi-Fibres Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.588-Arihant-Multi-Fibres-Limited_Withdrawal_December-2026_V1.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9851
+    },
+    {
+      "id": "e1b23026f12f5deb",
+      "src": "icra",
+      "title": "Hotel Barahi Private Limited: Ratings downgraded to [ICRANP] LD/D and moved to ‘Issuer Not Cooperating’ category with notice of rating withdrawal",
+      "co": "Hotel Barahi Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.587-Hotel-Barahi-Private-Limited_Default-and-INC_December-2026_V1.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9852
+    },
+    {
+      "id": "cb2adcc09d464d0e",
+      "src": "icra",
+      "title": "Charak Memorial Hospital Private Limited: Ratings downgraded to [ICRANP] LD/D",
+      "co": "Charak Memorial Hospital Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.586-Charak-Memorial-Hospital-Pvt.-Ltd._BLR-Surveillance_December-2026_Final.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9853
+    },
+    {
+      "id": "85f50d7b0da2be99",
+      "src": "icra",
+      "title": "C.G. Communications Limited: Ratings revised and moved to ‘Issuer Not Cooperating’ category with notice for ratings withdrawal",
+      "co": "C.G. Communications Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.585-C.G.-Communications-Limited_Ratings-placed-on-Issuer-not-Cooperating-category_December-2026.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9854
+    },
+    {
+      "id": "d8e1402f88db3e62",
+      "src": "icra",
+      "title": "Budhathoki Cold Storage Private Limited: Ratings downgraded to [ICRANP] LC+/A4 and moved to ‘Issuer not cooperating’ category with notice of ratings withdrawal",
+      "co": "Budhathoki Cold Storage Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.584-Budhathoki-Cold-Storage-Private-Limited_Issuer-not-cooperating_December-2026.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9855
+    },
+    {
+      "id": "a57ed8a69b8a2e4d",
+      "src": "icra",
+      "title": "Kalika Refinery Private Limited: Ratings withdrawn",
+      "co": "Kalika Refinery Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.583-Kalika-Refinery-Private-Limited_BLR-Withdrawal_Dec-2026.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9856
+    },
+    {
+      "id": "453b4cc2555ea943",
+      "src": "icra",
+      "title": "Syakar Trading Company Private Limited: Ratings withdrawn",
+      "co": "Syakar Trading Company Private Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.582-Syakar-Trading-Company-Private-Limited_Ratings-withdrawn_December_2026_Final.pdf",
+      "page": "",
+      "date": "2026-12-15",
+      "prec": "day",
+      "seq": 9857
     },
     {
       "id": "9aec30a6399d6874",
@@ -49358,12 +49479,13 @@
   ],
   "stats": {
     "bySource": {
+      "info": 835,
       "care": 857,
-      "icra": 2795,
-      "info": 834
+      "icra": 2805
     },
     "byDate": {
-      "2026-12-15": 3,
+      "2026-12-16": 1,
+      "2026-12-15": 13,
       "2026-12-14": 9,
       "2026-12-11": 7,
       "2026-12-10": 3,
@@ -49371,8 +49493,7 @@
       "2026-12-08": 3,
       "2026-12-07": 9,
       "2026-12-04": 10,
-      "2026-12-03": 5,
-      "2026-12-02": 1
+      "2026-12-03": 5
     },
     "byCompany": {
       "Grading of [ICRANP] ": 198,
