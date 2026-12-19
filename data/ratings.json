@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-18T08:21:30.302275",
-    "totalRecords": 4497,
+    "lastUpdated": "2026-12-19T07:57:57.013583",
+    "totalRecords": 4515,
     "sources": [
       "care",
       "icra",
@@ -9,6 +9,204 @@
     ]
   },
   "records": [
+    {
+      "id": "f7fc373e93d00e4e",
+      "src": "icra",
+      "title": "IME Limited: [ICRANP] LA/A1 assigned to bank loan limits; Issuer Rating reaffirmed",
+      "co": "IME Limited",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.594-IME-Limited_Fresh-BLR-and-IR-Surveillance_December_2026_Upload.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9895
+    },
+    {
+      "id": "8380e782b018da94",
+      "src": "icra",
+      "title": "Central Living Greens Pvt. Ltd.: [ICRANP] LB+/A4 assigned",
+      "co": "Central Living Greens Pvt. Ltd.",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.593-Central-Living-Greens-Pvt-Ltd_Fresh-BLR_October-2026_Final.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9896
+    },
+    {
+      "id": "788e308003fdea30",
+      "src": "care",
+      "title": "Annapurna Vista Retreat Private Limited - Long Term Rating Reaffirmed",
+      "co": "Annapurna Vista Retreat Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Annapurna_Vista_Retreat_Private_Limited_-_Long_Term_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9912
+    },
+    {
+      "id": "0bfb361906f0e697",
+      "src": "care",
+      "title": "B.N.B. Lake View Resort Apartment Private Limited - Bank Facilities Rating Reaffirmed",
+      "co": "B.N.B. Lake View Resort Apartment Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/B.N.B._Lake_View_Resort_Apartment_Private_Limited_-_Bank_Facilities_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9913
+    },
+    {
+      "id": "7bc4e8eb8db7e033",
+      "src": "care",
+      "title": "Bidari Nirman Sewa Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Bidari Nirman Sewa Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Bidari_Nirman_Sewa_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9914
+    },
+    {
+      "id": "45a9ea5d2c3c9401",
+      "src": "care",
+      "title": "Kwality Thai Foods Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Kwality Thai Foods Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Kwality_Thai_Foods_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9915
+    },
+    {
+      "id": "86b5d1a079fb2e2c",
+      "src": "care",
+      "title": "Mountain Hydro Nepal Limited - Bank Facilities Ratings Assigned",
+      "co": "Mountain Hydro Nepal Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Mountain_Hydro_Nepal_Limited_-_Bank_Facilities_Ratings_Assigned.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9916
+    },
+    {
+      "id": "a221b898857d53a4",
+      "src": "care",
+      "title": "O.C.B. Foods and Feeds Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "O.C.B. Foods & Feeds Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/O.C.B._Foods_and_Feeds_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9917
+    },
+    {
+      "id": "753937c0081d174f",
+      "src": "care",
+      "title": "Om Agro Products Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Om Agro Products Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Om_Agro_Products_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9918
+    },
+    {
+      "id": "110fd4f210292f8b",
+      "src": "care",
+      "title": "Om Chao Biro Feed Industries Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Om Chao Biro Feed Industries Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Om_Chao_Biro_Feed_Industries_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9919
+    },
+    {
+      "id": "aae1d8f63d386608",
+      "src": "care",
+      "title": "Om Chao Biro Pellet Feed Industries Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Om Chao Biro Pellet Feed Industries Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Om_Chao_Biro_Pellet_Feed_Industries_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9920
+    },
+    {
+      "id": "f15f83ae27d9063f",
+      "src": "care",
+      "title": "Super Hewa Power Company Limited - Issuer Rating Reaffirmed",
+      "co": "Super Hewa Power Company Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Super_Hewa_Power_Company_Limited_-_Issuer_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9921
+    },
+    {
+      "id": "0ca9bb8c2b11b286",
+      "src": "care",
+      "title": "Super Khudi Hydropower Limited - Issuer and Bank Facilities Rating Reaffirmed",
+      "co": "Super Khudi Hydropower Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Super_Khudi_Hydropower_Limited_-__Issuer_and_Bank_Facilities_Rating_Reaffirmed.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9922
+    },
+    {
+      "id": "e4b3dcb8ee31f814",
+      "src": "care",
+      "title": "Veda Hospitality Private Limited - Bank Facilities Ratings Reaffirmed",
+      "co": "Veda Hospitality Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Veda_Hospitality_Private_Limited_-_Bank_Facilities_Ratings_Reaffirmed-1.pdf",
+      "page": "",
+      "date": "2026-12-18",
+      "prec": "day",
+      "seq": 9923
+    },
+    {
+      "id": "d64ece53092b2593",
+      "src": "icra",
+      "title": "Dorjes Farm Resort Pvt. Ltd.: [ICRANP] LBB-/A4 assigned",
+      "co": "Dorjes Farm Resort Pvt. Ltd.",
+      "url": "https://www.icranepal.com/wp-content/uploads/2026/12/B.592-Dorjes-Farm-Resort-Pvt.-Ltd_Fresh-BLR_October_2026_Final-1.pdf",
+      "page": "",
+      "date": "2026-12-17",
+      "prec": "day",
+      "seq": 9897
+    },
+    {
+      "id": "87066d6ab2eb45a1",
+      "src": "info",
+      "title": "Bagmati Water Energy Limited: Bank Facilities Rating Revised",
+      "co": "Bagmati Water Energy Limited",
+      "url": "https://infomericsnepal.com/wp-content/uploads/2026/12/PR-Bagmati-Water-Energy-Private-Limited.pdf",
+      "page": "https://infomericsnepal.com/pressreleases/bagmati-water-energy-limited-bank-facilities-rating-revised/",
+      "date": "2026-12-17",
+      "prec": "day",
+      "seq": 9910
+    },
+    {
+      "id": "9647fb028525cd64",
+      "src": "info",
+      "title": "Hulas Wire Industries Limited: Bank Facilities Rating Reaffirmed",
+      "co": "Hulas Wire Industries Limited",
+      "url": "https://infomericsnepal.com/wp-content/uploads/2026/12/PR-Hulas-Wire-Industries-Limited.pdf",
+      "page": "https://infomericsnepal.com/pressreleases/hulas-wire-industries-limited-bank-facilities-rating-reaffirmed/",
+      "date": "2026-12-17",
+      "prec": "day",
+      "seq": 9911
+    },
+    {
+      "id": "cad688c12a8267bc",
+      "src": "care",
+      "title": "Shreeram Tobacco Udyog Private Limited - Short Term Rating Assigned",
+      "co": "Shreeram Tobacco Udyog Private Limited",
+      "url": "https://www.careratingsnepal.com/uploads/rr-pr/Shreeram_Tobacco_Udyog_Private__Limited_-_Short_Term_Rating_Assigned.pdf",
+      "page": "",
+      "date": "2026-12-17",
+      "prec": "day",
+      "seq": 9924
+    },
     {
       "id": "e50a0aa98962112f",
       "src": "info",
@@ -49479,11 +49677,13 @@
   ],
   "stats": {
     "bySource": {
-      "info": 835,
-      "care": 857,
-      "icra": 2805
+      "icra": 2808,
+      "care": 870,
+      "info": 837
     },
     "byDate": {
+      "2026-12-18": 14,
+      "2026-12-17": 4,
       "2026-12-16": 1,
       "2026-12-15": 13,
       "2026-12-14": 9,
@@ -49491,9 +49691,7 @@
       "2026-12-10": 3,
       "2026-12-09": 3,
       "2026-12-08": 3,
-      "2026-12-07": 9,
-      "2026-12-04": 10,
-      "2026-12-03": 5
+      "2026-12-07": 9
     },
     "byCompany": {
       "Grading of [ICRANP] ": 198,
